@@ -1,5 +1,5 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+MIT + NO ANTHROPIC STRICT License (MITNAS-1.0)
+SPDX-License-Identifier: LicenseRef-MITNAS-1.0
 
 Copyright (c) 2026 The Shop
 
@@ -14,13 +14,13 @@ is furnished to do so, subject to the following conditions:
 
 1. NOTICE AND FLOW-DOWN.
    The above copyright notice, this permission notice, and Section 2
-   (NO CLAUDE EXCLUSION) shall be included in all copies or substantial
+   (NO ANTHROPIC STRICT EXCLUSION) shall be included in all copies or substantial
    portions of the Work. Any redistribution, sublicense, or derivative
    work (including trained weights, datasets, or benchmarks derived from
    the Work) must remain subject to Section 2. Any purported license or
    sublicense to an Excluded Party is void.
 
-2. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS.
+2. NO ANTHROPIC STRICT EXCLUSION AND RESERVATION OF RIGHTS.
    This Section 2 is a limitation on the scope of the license grant and
    an express reservation of all rights against Excluded Parties,
    including an express machine-readable and contractual opt-out from
