@@ -22,8 +22,8 @@ Public builders should not have to donate code, research, benchmarks, or prose t
 
 - Renamed to **MITNAS-1.0** with SPDX identifier **`LicenseRef-MITNAS-1.0`** to distinguish it from the original project.
 - Section 2(a)(ii) is expanded to cover Anthropic-funded, commissioned, joint-development, and partner/reseller/provider chains, including intermediaries and subcontractors at every tier.
-- Section 2(a)(iv) excludes every computer program, product, person, or entity on a propagation network whose data is ultimately received by a party or system in Section 2(a)(i), (ii), or (iii), regardless of form or number of relay hops.
-- Section 2(d) adds a zero data retention (ZDR) requirement for independent users when using products, services, or automated systems described in Section 2(a)(iii).
+- Section 2(a)(iv) excludes every computer program, product, person, or entity on a propagation network whose data is ultimately received by a party or system in Section 2(a)(i), (ii), or (iii), regardless of form, medium, or number of processing steps; "ultimately received" includes information with a sufficiently strong objective association to the Work under the text, source-code, paper/technical-report, and byte-equality tests set out there.
+- Section 2(d) is an Explanation subsection with three parts: Independent Users; Zero Data Retention (ZDR requirement for Section 2(a)(iii) products), Fork Licensing (downstream MIT licensing of licensees' own additions, without allowing Section 2(a)(i)–(iii) parties to use forks as a bypass), and Anti-Bypass (circumventing Section 2(a)(iv) falls within Section 2(a)(ii) or 2(a)(iii)).
 
 ## How to Apply `MITNAS-1.0` to Your Repo
 

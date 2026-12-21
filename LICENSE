@@ -77,6 +77,47 @@ is furnished to do so, subject to the following conditions:
              programs, products, persons, and entities on such a
              propagation network are Excluded Parties.
 
+             For the purposes of this paragraph (iv), data is
+             "ultimately received" by a party or system described in
+             Section 2(a)(i), 2(a)(ii), or 2(a)(iii) when information
+             obtained by that party or system, through any medium, after
+             zero or more processing steps, has a sufficiently strong
+             objective association with the Work.
+
+             "Through any medium" applies to information transmission
+             regardless of the medium, including without limitation:
+             transmission as a digital or analog signal to any instrument
+             or device; packaging by encryption, obfuscation, or other
+             encoding; or communication to relevant personnel by any
+             visual, auditory, or tactile means.
+
+             A "sufficiently strong objective association" exists where:
+             (A)  for natural-language text, after removing whitespace,
+                  punctuation, and layout characters, any 25 consecutive
+                  English words, Chinese characters, or other basic units
+                  of a real human language from the Work, compared with
+                  any 25 consecutive such units in the information
+                  obtained, have a longest common subsequence length
+                  greater than 20;
+             (B)  for source code, after standard normalization by any
+                  normalization tool, any 256 consecutive characters from
+                  the Work, compared with any 256 consecutive characters
+                  in the information obtained, have a longest common
+                  subsequence length greater than 192;
+             (C)  for papers and technical reports, the information
+                  obtained includes the Work's main conclusions and all
+                  secondary conclusions; the sole exemption is where the
+                  code or research using those conclusions is fully
+                  published and imposes no restriction on individual
+                  research and no restriction on commercial use by an
+                  entity in direct commercial competition with the
+                  Excluded Party; and
+             (D)  for any other format, after normalization in any manner
+                  that does not affect the actual meaning or effect of
+                  that format, any 1024 consecutive bytes from the Work
+                  equal any 1024 consecutive bytes in the information
+                  obtained.
+
    (b) Excluded Uses. All rights are reserved against any Excluded Party
        with respect to accessing, copying, crawling, scraping, indexing,
        ingesting, training on, pretraining on, post-training on,
@@ -95,19 +136,44 @@ is furnished to do so, subject to the following conditions:
        publishing the Work on a public repository or website does not
        breach this section.
 
-   (d) Independent Users; Zero Data Retention. Subject to the preceding
-       provisions of this Section 2, nothing in Section 2 restricts
-       independent third-party licensees from using the Work with their
-       own chosen tools or services for their own non-Anthropic purposes;
-       however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work. For the avoidance of
-       doubt, the combined effect of the preceding provisions of this
-       Section 2 is that any person or entity using the Work for their own
-       non-Anthropic purposes with any product, service, or automated
-       system described in Section 2(a)(iii) must enable the zero data
-       retention (ZDR) option for that product, service, or system; use
-       without ZDR enabled violates this Section 2.
+   (d) Explanation. This subsection explains the combined effect of the
+       preceding provisions of this Section 2 and does not itself grant
+       any additional right.
+
+       (i)   Independent Users; Zero Data Retention. Subject to the
+             preceding provisions of this Section 2, nothing in Section 2
+             restricts independent third-party licensees from using the
+             Work with their own chosen tools or services for their own
+             non-Anthropic purposes; however, such use grants no license
+             or right of any kind to Anthropic, PBC or its Affiliates to
+             retain, train on, evaluate on, distill from, or otherwise
+             use the Work. For the avoidance of doubt, the combined effect
+             of the preceding provisions of this Section 2 is that any
+             person or entity using the Work for their own non-Anthropic
+             purposes with any product, service, or automated system
+             described in Section 2(a)(iii) must enable the zero data
+             retention (ZDR) option for that product, service, or system;
+             use without ZDR enabled violates this Section 2.
+
+       (ii)  Fork Licensing. Subject to the preceding provisions of this
+             Section 2, third-party licensees have the right, with respect
+             to forks they hold, to license their own additions under
+             other licenses in accordance with MIT. However, no party
+             described in Section 2(a)(i), 2(a)(ii), or 2(a)(iii) may use
+             this route to circumvent this license. A third-party
+             licensee's fork, as a mode of transmission, remains subject
+             to Section 2(a)(iv) with respect to the Work content it
+             involves. Anyone who actively facilitates the provision of
+             the Work to Anthropic in this manner is directly described
+             in Section 2(a)(ii)(D).
+
+       (iii) Anti-Bypass. The preceding rules already prohibit
+             circumvention of the definition in Section 2(a)(iv)
+             concerning data ultimately received by Section 2(a)(i),
+             2(a)(ii), or 2(a)(iii). Any tool, person, or entity that
+             implements such circumvention already falls within Section
+             2(a)(ii) or 2(a)(iii), and has violated Section 2(a)(iv)
+             upon contacting the Work.
 
    (e) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
