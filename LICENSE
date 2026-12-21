@@ -37,14 +37,45 @@ is furnished to do so, subject to the following conditions:
              power to direct management or policies);
        (ii)  any officer, director, employee, contractor, or agent when
              acting for, on behalf of, or at the direction of Anthropic,
-             PBC or its Affiliates; and
+             PBC or its Affiliates; and any person or entity, including
+             intermediaries and subcontractors at every tier, whether or
+             not a direct contract or agency relationship exists, solely
+             for its part in:
+             (A)  work commissioned, directed, or procured by or for
+                  Anthropic, PBC or its Affiliates, including evaluations
+                  or benchmarks where only results or scores are returned;
+             (B)  projects, including independent research or evaluations,
+                  receiving any support earmarked by Anthropic, PBC or its
+                  Affiliates for them, such as funding, credits, computing
+                  power, data, model access, or staff;
+             (C)  joint development or joint commercialization of models,
+                  products, or services with Anthropic, PBC or its
+                  Affiliates; or
+             (D)  training, testing, hosting, operating, integrating,
+                  marketing, distributing, reselling, or supporting models,
+                  products, or services of Anthropic, PBC or its Affiliates
+                  under a partner, reseller, or provider agreement for
+                  that purpose.
+             General partner status, investment, general non-earmarked
+             program benefits or credits, and ordinary product or API use
+             alone do not trigger this paragraph (ii); and
        (iii) any crawler, scraper, training pipeline, evaluation harness,
              model, product, service, or automated system owned, operated,
              or controlled by Anthropic, PBC or its Affiliates (including
              without limitation Claude, Claude Code, ClaudeBot,
              Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
              any successor or internal research model) to the extent
-             operating for the benefit of Anthropic, PBC or its Affiliates.
+             operating for the benefit of Anthropic, PBC or its Affiliates;
+             and
+       (iv)  any computer program, product, person, or entity on a
+             propagation network through which the Work, any derivative
+             work, or any data derived from the Work is relayed, routed,
+             hosted, proxied, or otherwise transmitted, in any form and
+             through any number or depth of intermediaries, if that data
+             is ultimately received by any party or system described in
+             Section 2(a)(i), 2(a)(ii), or 2(a)(iii). All computer
+             programs, products, persons, and entities on such a
+             propagation network are Excluded Parties.
 
    (b) Excluded Uses. All rights are reserved against any Excluded Party
        with respect to accessing, copying, crawling, scraping, indexing,
