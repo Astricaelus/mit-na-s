@@ -20,10 +20,12 @@ Public builders should not have to donate code, research, benchmarks, or prose t
 
 ## Key Differences from MITNC-1.0
 
-- Renamed to **MITNAS-1.0** with SPDX identifier **`LicenseRef-MITNAS-1.0`** to distinguish it from the original project.
-- Section 2(a)(ii) is expanded to cover Anthropic-funded, commissioned, joint-development, and partner/reseller/provider chains, including intermediaries and subcontractors at every tier.
-- Section 2(a)(iv) excludes every computer program, product, person, or entity on a propagation network whose data is ultimately received by a party or system in Section 2(a)(i), (ii), or (iii), regardless of form, medium, or number of processing steps; "ultimately received" includes information with a sufficiently strong objective association to the Work under the text, source-code, paper/technical-report, and byte-equality tests set out there.
-- Section 2(d) is an Explanation subsection with three parts: Independent Users; Zero Data Retention (ZDR requirement for Section 2(a)(iii) products), Fork Licensing (downstream MIT licensing of licensees' own additions, without allowing Section 2(a)(i)–(iii) parties to use forks as a bypass), and Anti-Bypass (circumventing Section 2(a)(iv) falls within Section 2(a)(ii) or 2(a)(iii)).
+1. Excluded Party extends to the funding/commissioning chain: Anthropic commissions/procurement, dedicated funding, joint development, partner/reseller/supply agreements, and intermediaries and subcontractors at every level may all be included in the exclusion scope.
+2. Full-chain accountability across dissemination networks: As long as the Work or derivative data is relayed through any form and at any depth and ultimately received by an Anthropic-related party, all programs, products, individuals, and entities along the chain are deemed Excluded Parties. Forking is not a way around this either: licensees may still license their own additions under other terms such as MIT, but the Work portion remains subject to 2(a)(iv), and actively using this to channel the Work to Anthropic falls directly under 2(a)(ii)(D).
+3. "Ultimately received" now has objective criteria: It is not just about whether the original text was received directly; text is judged by 25 words/LCS>20, source code by 256 characters/LCS>192, papers by primary + secondary conclusions, and other formats by 1024-byte equality.
+4. Independent users using Anthropic products must enable ZDR: Not enabling zero data retention violates the agreement (for the current situation, this means using Claude Code on subscription plans is prohibited).
+5. For works such as papers/technical reports, the conclusions therein are also within the prohibited scope of use. The only exemption clause: unless the code or research using these conclusions is fully published, and does not restrict individual research, nor does it restrict commercial use by entities in direct commercial competition with an Excluded Party.
+6. Anti-circumvention: Any tool, individual, or entity that implements a bypass of the 2(a)(iv) receipt definition itself already falls under 2(a)(ii) or 2(a)(iii).
 
 ## How to Apply `MITNAS-1.0` to Your Repo
 
