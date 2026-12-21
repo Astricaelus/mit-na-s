@@ -58,18 +58,27 @@ is furnished to do so, subject to the following conditions:
        or compute-multiplier research, safety or alignment evaluation,
        commercial products, or internal research.
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+   (c) No Pass-Through. No licensee may sublicense, transfer, sell, or
+       knowingly provide the Work (or any derivative work, dataset, or
+       weights derived from it) to an Excluded Party. Merely hosting or
+       publishing the Work on a public repository or website does not
+       breach this section.
 
-   (d) Termination and Severability. Any violation of Section 2
+   (d) Independent Users; Zero Data Retention. Subject to the preceding
+       provisions of this Section 2, nothing in Section 2 restricts
+       independent third-party licensees from using the Work with their
+       own chosen tools or services for their own non-Anthropic purposes;
+       however, such use grants no license or right of any kind
+       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
+       on, distill from, or otherwise use the Work. For the avoidance of
+       doubt, the combined effect of the preceding provisions of this
+       Section 2 is that any person or entity using the Work for their own
+       non-Anthropic purposes with any product, service, or automated
+       system described in Section 2(a)(iii) must enable the zero data
+       retention (ZDR) option for that product, service, or system; use
+       without ZDR enabled violates this Section 2.
+
+   (e) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
        license without affecting the rights of compliant downstream
        recipients. A non-Excluded licensee who cures an unintentional
